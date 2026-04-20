@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathew Sebastian | Portfolio</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #020617;
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        nav a {
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #fff;
+        }
+
+        section {
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        #home {
+            margin-top: 80px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: #38bdf8;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #38bdf8;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin-top: 15px;
+            background: #38bdf8;
+            color: #000;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: #0ea5e9;
+        }
+
+        .projects {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: #020617;
+            padding: 20px;
+            border-radius: 10px;
+            width: 250px;
+        }
+
+        footer {
+            background: #020617;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .contact a {
+            color: #38bdf8;
+            display: block;
+            margin: 5px 0;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h1>Mathew Sebastian</h1>
+    <p>Welcome to my digital portfolio</p>
+    <a href="#projects" class="btn">View My Work</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am Mathew Sebastian, passionate about building projects and exploring new technologies.
+        This portfolio showcases my work and skills.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+
+        <div class="card">
+            <h3>Mini Car Platform</h3>
+            <p>A project showcasing a mini car platform system.</p>
+            <a href="https://github.com/MATHEWSEBASTIAN12/mini-car-platform" class="btn" target="_blank">View Project</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+        <a href="mailto:mathewksebastian12@gmail.com">mathewksebastian12@gmail.com</a>
+        <a href="tel:7012350980">7012350980</a>
+        <a href="https://www.linkedin.com/in/mathew-sebastian-1895463a3" target="_blank">LinkedIn</a>
+        <a href="https://github.com/MATHEWSEBASTIAN12/mini-car-platform" target="_blank">GitHub</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Mathew Sebastian</p>
+</footer>
+
+<script>
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href'))
+                .scrollIntoView({
+                    behavior: 'smooth'
+                });
+        });
+    });
+</script>
+
+</body>
+</html>
